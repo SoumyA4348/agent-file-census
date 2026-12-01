@@ -8,7 +8,7 @@ for hidden or malicious instructions in them.
 ## Paper
 
 Are AI Coding-Agent Instruction Files Being Weaponised? A Census of 1.47 Million Files and a Test of Eight Coding
-Agents. Preprint, 2026 (link added when posted).
+Agents. Preprints.org, 2026. [doi:10.20944/preprints202611.3179.v1](https://doi.org/10.20944/preprints202611.3179.v1)
 
 Main results:
 
